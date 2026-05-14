@@ -1,0 +1,25 @@
+# Core
+python-dotenv>=1.0.0
+
+# Data analysis
+pandas>=2.2.0
+numpy>=1.26.0
+matplotlib>=3.8.0
+openpyxl>=3.1.0          # for reading .xlsx files
+gspread>=6.0.0           # Google Sheets access (optional)
+
+# Email validation
+email-validator>=2.1.0
+dnspython>=2.6.0         # MX record checks
+
+# User agent parsing (device detection)
+user-agents>=2.2.0
+
+# HTTP / APIs (for future Vector/UniFi calls)
+requests>=2.31.0
+
+# Dev tools
+pytest>=8.0.0
+pytest-cov>=4.1.0
+black>=24.0.0
+ruff>=0.3.0
